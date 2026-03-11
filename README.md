@@ -216,9 +216,9 @@ All functions return plain dicts that can be serialized to JSON.
 
 I have trained the YOLO26 Small model on the entire BDD100k Training dataset with old nomenclature. You can get the weights from huggingface repository:
 
-```python
-shravanda/yolo26-bdd100k
-```
+
+[shravanda/yolo26-bdd100k](https://huggingface.co/shravanda/yolo26-bdd100k/tree/main)
+
 ### Other variants
 
 | Variant | Weights File | Use Case |
